@@ -12,11 +12,11 @@ Jib currently builds into the [Docker V2.2](https://docs.docker.com/registry/spe
 
 #### Maven
 
-See [Extended Usage](jib-maven-plugin#extended-usage) for the `imageFormat` configuration.
+See [Extended Usage](/../../jib-maven-plugin#extended-usage) for the `imageFormat` configuration.
 
 #### Gradle
 
-See [Extended Usage](jib-gradle-plugin#extended-usage) for the `format` configuration.
+See [Extended Usage](/../../jib-gradle-plugin#extended-usage) for the `format` configuration.
 
 ### Can I define a custom entrypoint?
 
