@@ -12,11 +12,11 @@ Jib currently builds into the [Docker V2.2](https://docs.docker.com/registry/spe
 
 #### Maven
 
-See [Extended Usage](../jib-maven-plugin#extended-usage) for the `imageFormat` configuration.
+See [Extended Usage](../tree/master/jib-maven-plugin#extended-usage) for the `imageFormat` configuration.
 
 #### Gradle
 
-See [Extended Usage](../jib-gradle-plugin#extended-usage) for the `format` configuration.
+See [Extended Usage](../tree/master/jib-gradle-plugin#extended-usage) for the `format` configuration.
 
 ### Can I define a custom entrypoint?
 
@@ -56,7 +56,7 @@ However, if you need to run commands, you can build a custom image and configure
 
 #### Maven
 
-In [`jib-maven-plugin`](jib-maven-plugin), you can then use this custom base image by adding the following configuration:
+In [`jib-maven-plugin`](../tree/master/jib-maven-plugin), you can then use this custom base image by adding the following configuration:
 
 ```xml
 <configuration>
@@ -66,7 +66,7 @@ In [`jib-maven-plugin`](jib-maven-plugin), you can then use this custom base ima
 
 #### Gradle
 
-In [`jib-gradle-plugin`](jib-gradle-plugin), you can then use this custom base image by adding the following configuration:
+In [`jib-gradle-plugin`](../tree/master/jib-gradle-plugin), you can then use this custom base image by adding the following configuration:
 
 ```groovy
 jib.from.image = 'custom-base-image'
@@ -80,7 +80,7 @@ We currently do not support adding a custom directory to the image. If your appl
 
 ### Can I build to a local Docker daemon?
 
-We currently do not support building to a local Docker daemon. However, [this feature is in the pipeline and will be added in the future](/../../issues/48).
+We currently do not support building to a local Docker daemon. However, [this feature is in the pipeline and will be added in the future](../issues/48).
 
 You can still [`docker pull`](https://docs.docker.com/engine/reference/commandline/pull/) the image built with `jib-maven-plugin` to have it available in your local Docker daemon.
 
