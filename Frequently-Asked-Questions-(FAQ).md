@@ -2,6 +2,19 @@
 
 If a question you have is not answered below, please [submit an issue](../issues/new).
 
+[But, I'm not a Java developer.](#but-im-not-a-java-developer)
+[What image format does Jib use?](#what-image-format-does-jib-use)
+[Can I define a custom entrypoint?](#can-i-define-a-custom-entrypoint)
+[But I just want to set some JVM flags when running the image?](#but-i-just-want-to-set-some-jvm-flags-when-running-the-image)
+[Where is the application in the container filesystem?](#where-is-the-application-in-the-container-filesystem)
+[I need to RUN commands like `apt-get`.](#i-need-to-run-commands-like-apt-get)
+[Can I ADD a custom directory to the image?](#can-i-add-a-custom-directory-to-the-image)
+[Can I build to a local Docker daemon?](#can-i-build-to-a-local-docker-daemon)
+[I am seeing `ImagePullBackoff` on my pods.](#i-am-seeing-imagepullbackoff-on-my-pods-in-minikube)
+[How do I enable debugging?](#how-do-i-enable-debugging)
+[I would like to run my application with a javaagent.](#i-would-like-to-run-my-application-with-a-javaagent)
+[How can I tag my image with a timestamp?](#how-can-i-tag-my-image-with-a-timestamp)
+
 ### But, I'm not a Java developer.
 
 See [rules_docker](https://github.com/bazelbuild/rules_docker) for a similar existing container image build tool for the [Bazel build system](https://github.com/bazelbuild/bazel). The tool can build images for languages such as Python, NodeJS, Java, Scala, Groovy, C, Go, Rust, and D.
