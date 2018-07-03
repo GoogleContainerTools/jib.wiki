@@ -95,7 +95,7 @@ We currently do not support adding a custom directory to the image. If your appl
 
 ### Can I build to a local Docker daemon?
 
-See [`jib:dockerBuild` for Maven](/../../jib-maven-plugin#build-to-docker-daemon) and [`jibDockerBuild` for Gradle](/../../jib-gradle-plugin#build-to-docker-daemon).
+See [`jib:dockerBuild` for Maven](../tree/master/jib-maven-plugin#build-to-docker-daemon) and [`jibDockerBuild` for Gradle](../tree/master/jib-gradle-plugin#build-to-docker-daemon).
 
 You can also [`docker pull`](https://docs.docker.com/engine/reference/commandline/pull/) the image built with Jib to have it available in your local Docker daemon.
 
@@ -155,7 +155,9 @@ Then in the `jib-maven-plugin` configuration, set the `tag` to:
 
 ```xml
 <configuration>
-  <tag>${maven.build.timestamp}</tag>
+  <to>
+    <image>my-image-name:${maven.build.timestamp}</image>
+  </to>
 </configuration>
 ```
 
