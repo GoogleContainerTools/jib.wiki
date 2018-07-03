@@ -25,11 +25,11 @@ Jib currently builds into the [Docker V2.2](https://docs.docker.com/registry/spe
 
 #### Maven
 
-See [Extended Usage](../tree/master/jib-maven-plugin#extended-usage) for the `imageFormat` configuration.
+See [Extended Usage](../tree/master/jib-maven-plugin#extended-usage) for the `<container><format>` configuration.
 
 #### Gradle
 
-See [Extended Usage](../tree/master/jib-gradle-plugin#extended-usage) for the `format` configuration.
+See [Extended Usage](../tree/master/jib-gradle-plugin#extended-usage) for the `container.format` configuration.
 
 ### Can I define a custom entrypoint?
 
@@ -73,7 +73,9 @@ In [`jib-maven-plugin`](../tree/master/jib-maven-plugin), you can then use this 
 
 ```xml
 <configuration>
-  <from>custom-base-image</from>
+  <from>
+    <image>custom-base-image</image>
+  </from>
 </configuration>
 ```
 
@@ -93,9 +95,9 @@ We currently do not support adding a custom directory to the image. If your appl
 
 ### Can I build to a local Docker daemon?
 
-We currently do not support building to a local Docker daemon. However, [this feature is in the pipeline and will be added in the future](../issues/48).
+See [`jib:dockerBuild` for Maven](/../../jib-maven-plugin#build-to-docker-daemon) and [`jibDockerBuild` for Gradle](/../../jib-gradle-plugin#build-to-docker-daemon).
 
-You can still [`docker pull`](https://docs.docker.com/engine/reference/commandline/pull/) the image built with `jib-maven-plugin` to have it available in your local Docker daemon.
+You can also [`docker pull`](https://docs.docker.com/engine/reference/commandline/pull/) the image built with Jib to have it available in your local Docker daemon.
 
 You can also [run a local Docker registry](https://docs.docker.com/registry/deploying/) and point Jib to push to the local registry.
 
