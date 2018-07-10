@@ -1,5 +1,3 @@
-[![Analytics](https://cloud-tools-for-java-metrics.appspot.com/UA-121724379-2/wiki?useReferer)](https://github.com/igrigorik/ga-beacon)
-
 ## Frequently Asked Questions (FAQ)
 
 If a question you have is not answered below, please [submit an issue](../issues/new).
@@ -172,3 +170,6 @@ To tag the image with a timestamp, simply set the timestamp as the tag for `to.i
 ```groovy
 jib.to.image = 'gcr.io/my-gcp-project/my-app:' + System.nanoTime()
 ```
+
+<!-- We are using this to collect Google Analytics data. This is from https://github.com/igrigorik/ga-beacon. -->
+![Analytics](https://cloud-tools-for-java-metrics.appspot.com/UA-121724379-2/wiki?pixel&useReferer)
