@@ -139,7 +139,9 @@ See more at [Using Google Container Registry (GCR) with Minikube](https://ryanes
 
 ### I would like to run my application with a javaagent.
 
-*TODO: Provide solution.*
+See [Can I ADD a custom directory to the image?](#can-i-add-a-custom-directory-to-the-image).
+
+*TODO: Provide more comprehensive solution.*
 
 ### How can I tag my image with a timestamp?
 
