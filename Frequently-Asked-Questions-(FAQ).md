@@ -14,6 +14,7 @@ If a question you have is not answered below, please [submit an issue](../issues
 [Can I build to a local Docker daemon?](#can-i-build-to-a-local-docker-daemon)\
 [I am seeing `ImagePullBackoff` on my pods.](#i-am-seeing-imagepullbackoff-on-my-pods-in-minikube)\
 [How do I enable debugging?](#how-do-i-enable-debugging)\
+[Why is my image created 48 years ago?](#why-is-my-image-created-48-years-ago)\
 [I would like to run my application with a javaagent.](#i-would-like-to-run-my-application-with-a-javaagent)\
 [How can I tag my image with a timestamp?](#how-can-i-tag-my-image-with-a-timestamp)
 
@@ -136,6 +137,10 @@ See more at [Using Google Container Registry (GCR) with Minikube](https://ryanes
 ### How do I enable debugging?
 
 *TODO: Provide solution.*
+
+### Why is my image created 48 years ago?
+
+For reproducibility purposes, Jib sets the creation time of the container images to 0 (January 1st, 1970). If you would like to forgo reproducibility and use a real creation time, set [work in progress](https://github.com/GoogleContainerTools/jib/issues/413).
 
 ### I would like to run my application with a javaagent.
 
